@@ -1,0 +1,11 @@
+.container { max-width: 800px; margin: 0 auto; padding: 30px; font-family: Arial, sans-serif; }
+h1 { text-align: center; color: #333; margin-bottom: 20px; }
+.controls { display: flex; gap: 10px; justify-content: center; margin-bottom: 20px; }
+button { padding: 10px 20px; background-color: #4CAF50; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; }
+button:hover { background-color: #45a049; }
+.loading { text-align: center; color: #666; font-style: italic; }
+.output { min-height: 200px; padding: 15px; background-color: #f9f9f9; border: 1px solid #ddd; border-radius: 4px; }
+.card { padding: 15px; margin-bottom: 10px; background: white; border-left: 4px solid #4CAF50; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.card h3 { color: #333; margin-bottom: 8px; }
+.card p { color: #666; margin: 4px 0; font-size: 14px; }
+.card.success { border-left-color: #2196F3; background-color: #e3f2fd; }
