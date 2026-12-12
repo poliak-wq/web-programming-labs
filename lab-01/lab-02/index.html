@@ -7,17 +7,20 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <header>
         <h1>Лабораторная работа №2: Ajax и JSONPlaceholder API</h1>
-        
-        <div class="controls">
+    </header>
+
+    <main>
+        <nav class="controls">
             <button id="loadPosts">Загрузить посты</button>
             <button id="loadUsers">Загрузить пользователей</button>
             <button id="createPost">Создать пост</button>
-        </div>
+        </nav>
 
-        <div id="output" class="output"></div>
-    </div>
+        <section id="output" class="output" aria-live="polite">
+        </section>
+    </main>
 
     <script src="script.js"></script>
 </body>
